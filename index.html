@@ -1,0 +1,8 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self' wss://*.trycloudflare.com; object-src 'none'; base-uri 'none'"><title>会聊 · 会议聊天室</title><link rel="stylesheet" href="style.css"></head><body>
+<header><strong>会聊</strong><span>会议聊天室</span><button id="switch" hidden>切换账号</button></header><main>
+<section id="login"><h1>选择账号</h1><form id="signin"><label for="accounts">此设备上的账号</label><select id="accounts"></select><label id="nickLabel" for="nick">昵称</label><input id="nick" maxlength="16" autocomplete="nickname" placeholder="输入昵称"><button class="primary">继续</button></form></section>
+<section id="lobby" hidden><h1 id="hello"></h1><form id="join"><label for="link">会议邀请链接</label><input type="url" id="link" required placeholder="粘贴主持人分享的链接"><button class="primary">加入会议</button></form>
+<h2>聊天记录</h2><p class="sub">此设备保留最近 5 场聊天，收藏的会议单独保存。</p><div id="library"></div></section>
+<section id="room" hidden><div class="row"><h1 id="title"></h1><span id="presence"></span></div><div class="actions"><button id="back">返回</button><button id="pin">收藏</button><button id="copy" hidden>复制邀请</button></div>
+<div id="feed" role="log" aria-label="聊天消息"></div><form id="compose" hidden><input id="text" maxlength="500" autocomplete="off" placeholder="输入消息" aria-label="聊天消息"><button class="primary">发送</button></form></section>
+<p id="status" role="status"></p><footer><a href="./download.html">下载 Windows 主持端</a></footer></main><script type="module" src="app.js"></script></body></html>
